@@ -1,0 +1,19 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-12-11T18:00:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "GraamBank — Pitch Deck",
+  "order": ["cover", "problem", "solution", "home", "saathi", "agents", "loan", "shg", "goals", "offline", "impact", "model", "closing"],
+  "sections": {
+    "intro": {"description": "Opening and the problem rural banking faces", "start": "cover"},
+    "product": {"description": "The GraamBank product, walked through screen by screen", "start": "solution"},
+    "business": {"description": "Why now, the business model, and the ask", "start": "impact"}
+  },
+  "cover": "cover",
+  "faces": {
+    "fraunces": {"family": "Fraunces", "href": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"},
+    "plus-jakarta-sans": {"family": "Plus Jakarta Sans", "href": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"}
+  },
+  "designSystems": []
+}
