@@ -9,8 +9,8 @@ in your own browser's `localStorage` — nothing is sent anywhere.
 ## Quick start (2 steps)
 
 ```bash
-git clone https://github.com/Shan0025-bit/Banking-application.git
-cd Banking-application
+git clone https://github.com/PratikGautam-dev/banking.git
+cd banking
 ```
 
 Then just **double-click `index.html`** — it opens straight in your default browser. That's it.
@@ -90,7 +90,7 @@ The deck is a real, standalone `.pptx` file at the root of this repo: **`GraamBa
 
 - **From a clone:** just open it — it's a normal PowerPoint file, no special viewer needed.
 - **Without cloning:** download it directly from GitHub:
-  https://raw.githubusercontent.com/Shan0025-bit/Banking-application/main/GraamBank-Pitch-Deck.pptx
+  https://raw.githubusercontent.com/PratikGautam-dev/banking/main/GraamBank-Pitch-Deck.pptx
   (right-click that link → "Save link as…" if your browser tries to preview it inline instead
   of downloading).
 - **To open it** you need PowerPoint, LibreOffice Impress, or Google Slides (File → Open →
